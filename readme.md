@@ -6,7 +6,7 @@ KAIST 산업디자인학과의 새로운 로고는 학과의 이름인 I와 D를
 
 The new identity for the KAIST Department of Industrial Design brings together the letters I and D with a circle and a square. The two shapes represent aspects of the discipline: relationships between people and society, and the structures and systems of knowledge through which design operates. Distinct in two dimensions, the shapes can also come together as a single form, appearing as a circle or a square depending on the point of view. The identity holds space for different perspectives and approaches, reflecting the range of ideas and activities that make up the department.
 
-[다운로드 Download](assets/kaist-id-logo.ai?raw=true)
+[다운로드 Download](https://github.com/visinst/idid/raw/refs/heads/main/assets/kaist-id-logo.ai)
 
 ## 로고의 구조 Construction
 
@@ -22,7 +22,7 @@ The D inside the circle is the same height as the KAIST wordmark. Leave one I-sq
   <img src="assets/logo/wordmark-horizontal.svg" alt="KAIST Industrial Design set on one line." width="49%">
 </p>
 
-[다운로드 Download](assets/kaist-id-logo.ai?raw=true)
+[다운로드 Download](https://github.com/visinst/idid/raw/refs/heads/main/assets/kaist-id-logo.ai)
 
 ## 움직임 Motion
 
@@ -32,12 +32,12 @@ Industrial Design의 두 단어가 각각 첫 글자만 남기고 줄어들며 �
 **Smooth**
 
 <div><a href="assets/kaist-id-animation/kaist-id-smooth.mp4"><img src="assets/previews/smooth.gif" alt="Smooth motion on light gray." width="50%"></a><a href="assets/kaist-id-animation/kaist-id-smooth-inverted.mp4"><img src="assets/previews/smooth-inverted.gif" alt="Smooth motion on black." width="50%"></a><br>
-<a href="assets/kaist-id-animation/kaist-id-smooth.mp4?raw=true"><img src="assets/previews/download.svg" alt="다운로드 Download — Smooth, light gray" width="50%" height="24"></a><a href="assets/kaist-id-animation/kaist-id-smooth-inverted.mp4?raw=true"><img src="assets/previews/download.svg" alt="다운로드 Download — Smooth, black" width="50%" height="24"></a></div>
+<a href="https://github.com/visinst/idid/raw/refs/heads/main/assets/kaist-id-animation/kaist-id-smooth.mp4"><img src="assets/previews/download.svg" alt="다운로드 Download — Smooth, light gray" width="50%" height="24"></a><a href="https://github.com/visinst/idid/raw/refs/heads/main/assets/kaist-id-animation/kaist-id-smooth-inverted.mp4"><img src="assets/previews/download.svg" alt="다운로드 Download — Smooth, black" width="50%" height="24"></a></div>
 
 **Bouncy**
 
 <div><a href="assets/kaist-id-animation/kaist-id-bouncy.mp4"><img src="assets/previews/bouncy.gif" alt="Bouncy motion on light gray." width="50%"></a><a href="assets/kaist-id-animation/kaist-id-bouncy-inverted.mp4"><img src="assets/previews/bouncy-inverted.gif" alt="Bouncy motion on black." width="50%"></a><br>
-<a href="assets/kaist-id-animation/kaist-id-bouncy.mp4?raw=true"><img src="assets/previews/download.svg" alt="다운로드 Download — Bouncy, light gray" width="50%" height="24"></a><a href="assets/kaist-id-animation/kaist-id-bouncy-inverted.mp4?raw=true"><img src="assets/previews/download.svg" alt="다운로드 Download — Bouncy, black" width="50%" height="24"></a></div>
+<a href="https://github.com/visinst/idid/raw/refs/heads/main/assets/kaist-id-animation/kaist-id-bouncy.mp4"><img src="assets/previews/download.svg" alt="다운로드 Download — Bouncy, light gray" width="50%" height="24"></a><a href="https://github.com/visinst/idid/raw/refs/heads/main/assets/kaist-id-animation/kaist-id-bouncy-inverted.mp4"><img src="assets/previews/download.svg" alt="다운로드 Download — Bouncy, black" width="50%" height="24"></a></div>
 
 ## 입체 In three dimensions
 
